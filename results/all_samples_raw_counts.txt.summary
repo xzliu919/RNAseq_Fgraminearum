@@ -1,0 +1,15 @@
+Status	/tmp/RNAseq_Fgraminearum/Light-0h_1_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-0h_2_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-0h_3_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-24h_1_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-24h_2_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-24h_3_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-48h_1_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-48h_2_Aligned.sortedByCoord.out.bam	/tmp/RNAseq_Fgraminearum/Light-48h_3_Aligned.sortedByCoord.out.bam
+Assigned	33638892	36591584	33607936	38585502	21878823	17798205	33638892	36591584	33607936
+Unassigned_Unmapped	0	0	0	0	0	0	0	0	0
+Unassigned_Read_Type	0	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	170004	189208	173807	210652	90402	80181	170004	189208	173807
+Unassigned_Secondary	0	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	1750317	1874989	1743722	2040045	1142358	939568	1750317	1874989	1743722
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	1098585	1187802	1093174	1420243	813161	659163	1098585	1187802	1093174
